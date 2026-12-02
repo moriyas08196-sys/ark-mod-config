@@ -1,0 +1,47 @@
+{
+  "Settings": {
+    "ArmorMerchant": {
+		"MarketDisabled": false, //true will destroy the market
+		"RestockOnSale": true,  //on true will restock the market when all items are sold
+		"PriceMultiplier": 0.1, // overall price multiplier for this market / 0=disabled
+		"ItemsToSell": 25, //amount of orders a market is doing at onced / 0=disabled
+		"MinPricePerItem": 10, //min price per item / 0=disabled
+		"MaxPricePerItem": 500, //max prive per item / 0=disabled
+		"ExcludedItems": [ //exluded items 
+		"/Game/PrimalEarth/CoreBlueprints/Items/Armor/TEK/PrimalItemArmor_TekBoots.PrimalItemArmor_TekBoots_C"
+	  ]
+    },
+    "WeaponMerchant": {
+		"MarketDisabled": false,
+		"RestockOnSale": true,
+		"PriceMultiplier": 5.0,
+		"ItemsToSell": 20,
+		"MinPricePerItem": 5000,
+		"MaxPricePerItem": 500000,
+		"ExcludedItems": []
+    },
+    "CreatureMerchant": {
+		"MarketDisabled": false,
+		"RestockOnSale": true,
+		"PriceMultiplier": 0.1,
+		"ItemsToSell": 30,
+		"MinPricePerItem": 1000,
+		"MaxPricePerItem": 2000,
+		"ExcludedDinos": [ //exluded dinos 
+		"/Game/PrimalEarth/Dinos/Achatina/Achatina_Character_BP.Achatina_Character_BP_C"
+		],
+		"MinDinoLevelMulti": 1, //min range 0=disabled/vanilla | 0 is representing the min level a dino will spawn naturally. 1 is the max level.
+		"MaxDinoLevelMulti": 1.0	//max Dino level Range 0=disabled/vanilla
+    },
+    "SaddleMerchant": {
+		"MarketDisabled": false,
+		"RestockOnSale": true,
+		"PriceMultiplier": 3.0,
+		"ItemsToSell": 12,
+		"MinPricePerItem": 50000,
+		"MaxPricePerItem": 300000,
+		"ExcludedItems": []
+    },
+    "GlobalTimeForScan": 30.0 // global timer for scanning new markets
+  }
+}
