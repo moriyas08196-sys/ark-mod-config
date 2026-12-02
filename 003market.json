@@ -26,9 +26,8 @@
       "ItemsToSell": 50,
       "MinPricePerItem": 1000,
       "MaxPricePerItem": 2000,
-      "ExcludedDinos": [
-      ],
-      "MinDinoLevelMulti": 1.0,
+      "ExcludedDinos": [],
+      "MinDinoLevelMulti": 0.999,
       "MaxDinoLevelMulti": 1.0
     },
     "SaddleMerchant": {
@@ -40,6 +39,6 @@
       "MaxPricePerItem": 300000,
       "ExcludedItems": []
     },
-    "GlobalTimeForScan": 30.0
+    "GlobalTimeForScan": 1.0
   }
 }
